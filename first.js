@@ -1,4 +1,4 @@
-let gameNum = 65;
+let gameNum = 90;
 let userNum = prompt ("Guess the game number : ");
 
 while(userNum !== gameNum){  
